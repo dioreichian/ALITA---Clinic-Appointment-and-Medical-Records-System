@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">ALITA</title>
+  <rect width="48" height="48" rx="15" fill="#0E5E66"/>
+  <path d="M22 10h4v11h11v4H26v11h-4V25H11v-4h11z" fill="#F6F8F1"/>
+  <circle cx="37" cy="11" r="3" fill="#7FD6DC"/>
+</svg>
